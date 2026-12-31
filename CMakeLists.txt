@@ -12,7 +12,7 @@ set(CASTXML_SUPERBUILD_GIT_TAG "0b677ec7bd49fa64bf7761aaed5a5129293c8094"
 # The superbuild pins its own CastXML revision and FORCE-sets it in the cache,
 # so it can't be overridden with -D. PatchCastXMLSuperbuild.cmake rewrites
 # that pin to this revision instead.
-set(CASTXML_GIT_TAG "v0.8.0" CACHE STRING "CastXML Git revision")
+set(CASTXML_GIT_TAG "v0.9.1" CACHE STRING "CastXML Git revision")
 
 include(FetchContent)
 FetchContent_Declare(castxmlsuperbuild
