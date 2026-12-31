@@ -3,7 +3,7 @@
 Introduction
 ============
 
-The latest CastXML python wheels provide the CastXML 0.8.0 executable, built
+The latest CastXML python wheels provide the CastXML 0.9.1 executable, built
 from source with the [CastXML superbuild][superbuild].
 
 CastXML is a C-family abstract syntax tree XML output tool.
